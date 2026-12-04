@@ -1,0 +1,25 @@
+.DS_Store
+
+__pycache__/
+*.py[cod]
+*.log
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+**/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+
+# Datasets
+*.csv
+
+# ML models
+*.safetensors
+*.pkl
